@@ -1,0 +1,1 @@
+Upload all files in this folder to the same HTTPS website (e.g. static hosting). Open index.html URL in Safari, Share > Add to Home Screen > Add. Open once online, then test airplane mode. External maps, ticket sites and live data need internet. Existing localStorage data on another origin does not migrate automatically.
